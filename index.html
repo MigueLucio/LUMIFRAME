@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Lumiframe es un equipo de estudiantes que cuenta historias con fotografía y video. Descubre nuestro trabajo de fotografía y restauración.">
+  <title>Lumiframe | Fotografía y video</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <section class="hero" aria-labelledby="titulo-inicio">
+    <img class="hero__image" data-imagen="imagenPortada" alt="" fetchpriority="high" hidden>
+    <header class="hero__header">
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="brand site-nav__brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+          <span class="menu-toggle__icon" aria-hidden="true"></span>
+          Menú
+        </button>
+        <div class="site-nav__links" id="menu-principal">
+          <ul class="site-nav__group">
+            <li><a href="./index.html" aria-current="page">Inicio</a></li>
+            <li><a href="./nosotros.html">Nosotros</a></li>
+            <li><a data-destino="servicios" role="link" aria-disabled="true">Servicios</a></li>
+          </ul>
+          <ul class="site-nav__group">
+            <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
+            <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
+            <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <div class="hero__copy shell">
+      <h1 id="titulo-inicio">Muchos recuerdos en una imagen</h1>
+      <p>Estudio de fotografía profesional</p>
+    </div>
+  </section>
+
+  <main id="contenido" tabindex="-1">
+    <section class="section shell about" aria-labelledby="titulo-nosotros">
+      <div class="about__photos">
+        <div class="photo about__side"><img data-imagen="imagenConocenos1" alt="" width="360" height="780"
+            loading="lazy" hidden></div>
+        <div class="photo about__center"><img data-imagen="imagenConocenos2" alt="" width="520" height="1040"
+            loading="lazy" hidden></div>
+        <div class="photo about__side"><img data-imagen="imagenConocenos3" alt="" width="360" height="780"
+            loading="lazy" hidden></div>
+      </div>
+      <div class="about__copy">
+        <p class="eyebrow">Nuestro propósito</p>
+        <h2 id="titulo-nosotros">Recuerdos duraderos a través de imágenes impresionantes y conmovedoras</h2>
+        <p>Somos el equipo de Lumiframe. Estudiamos fotografía y video y nos gusta contar historias con imágenes, desde
+          los gestos que pasan desapercibidos hasta los momentos que todos quieren recordar.</p>
+        <p>Retratamos personas y celebraciones, y restauramos fotografías para que esos recuerdos puedan volver a verse
+          y compartirse.</p>
+        <a class="button" href="./nosotros.html">Conócenos</a>
+      </div>
+    </section>
+
+    <section class="section shell services" aria-labelledby="titulo-servicios">
+      <h2 class="section-title" id="titulo-servicios">Volver a ver es volver a sentir</h2>
+      <div class="services__grid">
+        <article class="service">
+          <div class="comparison">
+            <div class="comparison__layer comparison__layer--after">
+              <img data-imagen="imagenServicio1Despues" alt="" width="720" height="674" loading="lazy" hidden>
+            </div>
+            <div class="comparison__layer comparison__layer--before">
+              <img data-imagen="imagenServicio1Antes" alt="" width="720" height="674" loading="lazy" hidden>
+            </div>
+            <span class="comparison__label comparison__label--before" aria-hidden="true">Antes</span>
+            <span class="comparison__label comparison__label--after" aria-hidden="true">Después</span>
+            <span class="comparison__divider" aria-hidden="true"><span class="comparison__handle">‹ ›</span></span>
+            <input class="comparison__input" type="range" min="0" max="100" value="50"
+              aria-label="Porcentaje visible del antes: Recuperar lo que parecía perdido"
+              aria-valuetext="50 % antes, 50 % después">
+          </div>
+          <h3>Recuperar lo que parecía perdido</h3>
+          <p>Demostración de reparación de rasgaduras: continuidad del rostro y de los detalles.</p>
+        </article>
+        <article class="service">
+          <div class="comparison">
+            <div class="comparison__layer comparison__layer--after">
+              <img data-imagen="imagenServicio2Despues" alt="" width="720" height="674" loading="lazy" hidden>
+            </div>
+            <div class="comparison__layer comparison__layer--before">
+              <img data-imagen="imagenServicio2Antes" alt="" width="720" height="674" loading="lazy" hidden>
+            </div>
+            <span class="comparison__label comparison__label--before" aria-hidden="true">Antes</span>
+            <span class="comparison__label comparison__label--after" aria-hidden="true">Después</span>
+            <span class="comparison__divider" aria-hidden="true"><span class="comparison__handle">‹ ›</span></span>
+            <input class="comparison__input" type="range" min="0" max="100" value="50"
+              aria-label="Porcentaje visible del antes: La fuerza de los detalles"
+              aria-valuetext="50 % antes, 50 % después">
+          </div>
+          <h3>La fuerza de los detalles</h3>
+          <p>Demostración de recuperación de contraste: profundidad, luces y definición.</p>
+        </article>
+        <article class="service">
+          <div class="comparison">
+            <div class="comparison__layer comparison__layer--after">
+              <img data-imagen="imagenServicio3Despues" alt="" width="720" height="674" loading="lazy" hidden>
+            </div>
+            <div class="comparison__layer comparison__layer--before">
+              <img data-imagen="imagenServicio3Antes" alt="" width="720" height="674" loading="lazy" hidden>
+            </div>
+            <span class="comparison__label comparison__label--before" aria-hidden="true">Antes</span>
+            <span class="comparison__label comparison__label--after" aria-hidden="true">Después</span>
+            <span class="comparison__divider" aria-hidden="true"><span class="comparison__handle">‹ ›</span></span>
+            <input class="comparison__input" type="range" min="0" max="100" value="50"
+              aria-label="Porcentaje visible del antes: Un recuerdo, nuevos matices"
+              aria-valuetext="50 % antes, 50 % después">
+          </div>
+          <h3>Un recuerdo, nuevos matices</h3>
+          <p>Demostración de colorización: una interpretación del color sobre el mismo retrato.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell gallery" aria-labelledby="titulo-galeria">
+      <h2 class="section-title section-title--small" id="titulo-galeria">Galería</h2>
+      <div class="gallery__grid">
+        <button class="photo gallery__item gallery__item--1" type="button" aria-label="Ampliar foto 1" disabled><img
+            data-imagen="imagenGaleria1" alt="" width="640" height="300" loading="lazy" hidden></button>
+        <button class="photo gallery__item gallery__item--2" type="button" aria-label="Ampliar foto 2" disabled><img
+            data-imagen="imagenGaleria2" alt="" width="640" height="790" loading="lazy" hidden></button>
+        <button class="photo gallery__item gallery__item--3" type="button" aria-label="Ampliar foto 3" disabled><img
+            data-imagen="imagenGaleria3" alt="" width="640" height="300" loading="lazy" hidden></button>
+        <button class="photo gallery__item gallery__item--4" type="button" aria-label="Ampliar foto 4" disabled><img
+            data-imagen="imagenGaleria4" alt="" width="640" height="790" loading="lazy" hidden></button>
+        <button class="photo gallery__item gallery__item--5" type="button" aria-label="Ampliar foto 5" disabled><img
+            data-imagen="imagenGaleria5" alt="" width="640" height="300" loading="lazy" hidden></button>
+        <button class="photo gallery__item gallery__item--6" type="button" aria-label="Ampliar foto 6" disabled><img
+            data-imagen="imagenGaleria6" alt="" width="640" height="790" loading="lazy" hidden></button>
+      </div>
+      <dialog class="viewer" aria-labelledby="titulo-visor">
+        <h3 class="visually-hidden" id="titulo-visor">Fotografía ampliada</h3>
+        <div class="viewer__body">
+          <form method="dialog">
+            <button class="viewer__close" type="submit" aria-label="Cerrar fotografía" autofocus>×</button>
+          </form>
+          <img class="viewer__image" alt="">
+        </div>
+      </dialog>
+    </section>
+
+    <section class="section shell testimonials" aria-labelledby="titulo-testimonios">
+      <h2 class="section-title section-title--small" id="titulo-testimonios">Testimonios</h2>
+      <div class="testimonials__grid">
+        <figure class="testimonial">
+          <div class="photo testimonial__photo"><img data-imagen="imagenTestimonio1" alt="" width="640" height="512"
+              loading="lazy" hidden></div>
+          <blockquote>
+            <p>“Estamos muy felices con el trabajo que hicieron. Capturaron cada momento especial de nuestra boda de una
+              manera increíble. Las fotografías quedaron hermosas y nos permitirán recordar ese día para siempre.
+              ¡Muchas gracias por su dedicación!”</p>
+          </blockquote>
+          <figcaption>Andrea y Luis</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="photo testimonial__photo"><img data-imagen="imagenTestimonio2" alt="" width="640" height="512"
+              loading="lazy" hidden></div>
+          <blockquote>
+            <p>“Contratarlos para nuestra graduación fue una excelente decisión. Las fotos quedaron muy bonitas,
+              capturaron la emoción de ese día y estuvieron atentos a cada detalle. Sin duda, un recuerdo que
+              guardaremos con mucho cariño.”</p>
+          </blockquote>
+          <figcaption>Daniela R.</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="photo testimonial__photo"><img data-imagen="imagenTestimonio3" alt="" width="640" height="512"
+              loading="lazy" hidden></div>
+          <blockquote>
+            <p>“Tenía una fotografía antigua de mi familia que estaba bastante deteriorada y pensé que ya no podría
+              recuperarla. El resultado me sorprendió muchísimo, lograron restaurarla con gran cuidado y devolverle sus
+              detalles. Estoy muy agradecida por conservar ese recuerdo tan especial.”</p>
+          </blockquote>
+          <figcaption>Carolina M.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact-banner" aria-labelledby="titulo-contacto">
+    <img class="contact-banner__image" data-imagen="imagenContacto" alt="" width="1248" height="524" loading="lazy"
+      hidden>
+    <div class="contact-banner__content shell">
+      <h2 id="titulo-contacto">Conectemos</h2>
+      <div class="contact-banner__action">
+        <p>Esperamos tener noticias suyas muy pronto y poder ayudarle a crear recuerdos que durarán toda la vida.</p>
+        <a class="contact-banner__button" data-destino="contacto" role="link" aria-disabled="true">Ponte en contacto</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <div class="footer__identity">
+        <a class="brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+        <p>Muchos recuerdos<br> en una imagen</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="./index.html" aria-current="page">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a data-destino="servicios" role="link" aria-disabled="true">Servicios</a></li>
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
+          <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
+          <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copyright">© 2026 LUMIFRAME. Imágenes y trabajos de demostración.</p>
+      <a class="footer__youtube" data-destino="youtube" role="link" aria-disabled="true">
+        <span class="play-icon" aria-hidden="true"></span>
+        YouTube
+      </a>
+    </div>
+  </footer>
+</body>
+
+</html>

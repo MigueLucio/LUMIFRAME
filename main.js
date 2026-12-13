@@ -1,0 +1,114 @@
+"use strict";
+
+const { imagenes, descripciones, destinos } = configuracionLumiframe;
+
+for (const enlace of document.querySelectorAll("[data-destino]")) {
+  const destino = destinos[enlace.dataset.destino]?.trim();
+  if (destino) {
+    enlace.setAttribute("href", destino);
+    enlace.removeAttribute("role");
+    enlace.removeAttribute("aria-disabled");
+  }
+}
+
+const navegacion = document.querySelector(".site-nav");
+const botonMenu = navegacion.querySelector(".menu-toggle");
+const menu = navegacion.querySelector(".site-nav__links");
+const menuMovil = window.matchMedia("(max-width: 56rem)");
+
+function mostrarMenu(abierto) {
+  botonMenu.setAttribute("aria-expanded", String(abierto));
+  menu.classList.toggle("is-open", abierto);
+}
+
+navegacion.classList.add("is-enhanced");
+botonMenu.hidden = false;
+botonMenu.addEventListener("click", () => {
+  const abierto = !menu.classList.contains("is-open");
+  mostrarMenu(abierto);
+  if (abierto) botonMenu.focus({ preventScroll: true });
+});
+menuMovil.addEventListener("change", () => mostrarMenu(false));
+
+navegacion.addEventListener("keydown", (evento) => {
+  if (evento.key === "Escape" && menu.classList.contains("is-open")) {
+    mostrarMenu(false);
+    botonMenu.focus();
+  }
+});
+
+document.addEventListener("click", (evento) => {
+  if (menu.classList.contains("is-open") && !navegacion.contains(evento.target)) {
+    mostrarMenu(false);
+  }
+});
+
+for (const comparador of document.querySelectorAll(".comparison")) {
+  const control = comparador.querySelector(".comparison__input");
+
+  function actualizarComparador() {
+    const antes = control.valueAsNumber;
+    comparador.style.setProperty("--reveal", `${antes}%`);
+    // Compensa el espacio que reserva el control nativo en ambos extremos.
+    comparador.style.setProperty("--edge-weight", 0.5 - antes / 100);
+    comparador.dataset.limit = antes === 0 ? "min" : antes === 100 ? "max" : "";
+    control.setAttribute("aria-valuetext", `${antes} % antes, ${100 - antes} % después`);
+  }
+
+  control.addEventListener("input", actualizarComparador);
+  actualizarComparador();
+}
+
+for (const imagen of document.querySelectorAll("[data-imagen]")) {
+  const nombre = imagen.dataset.imagen;
+  const ruta = imagenes[nombre]?.trim();
+  const botonFoto = imagen.closest(".gallery__item");
+
+  if (botonFoto) {
+    const descripcion = descripciones[nombre]?.trim();
+    if (descripcion) {
+      imagen.alt = descripcion;
+      botonFoto.setAttribute("aria-label", `Ampliar foto: ${descripcion}`);
+    } else {
+      imagen.alt = `Fotografía ${nombre.replace("imagenGaleria", "")} de la galería`;
+    }
+  }
+
+  if (ruta) {
+    imagen.addEventListener("load", () => {
+      imagen.hidden = false;
+      if (botonFoto) botonFoto.disabled = false;
+    });
+    imagen.src = ruta;
+  }
+}
+
+const galeria = document.querySelector(".gallery__grid");
+const visor = document.querySelector(".viewer");
+
+if (galeria && visor) {
+  const imagenAmpliada = visor.querySelector(".viewer__image");
+  let botonFotoActivo;
+
+  galeria.addEventListener("click", (evento) => {
+    const botonFoto = evento.target.closest(".gallery__item");
+    if (!botonFoto || botonFoto.disabled) return;
+
+    const imagen = botonFoto.querySelector("img");
+    botonFotoActivo = botonFoto;
+    imagenAmpliada.alt = imagen.alt;
+    imagenAmpliada.src = imagen.currentSrc || imagen.src;
+    visor.showModal();
+  });
+
+  visor.addEventListener("click", (evento) => {
+    if (evento.target === visor) visor.close();
+  });
+
+  visor.addEventListener("close", () => {
+    if (visor.open) return;
+    imagenAmpliada.removeAttribute("src");
+    botonFotoActivo?.focus({ preventScroll: true });
+    botonFotoActivo = undefined;
+  });
+}
