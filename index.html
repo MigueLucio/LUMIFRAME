@@ -15,29 +15,30 @@
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
 
+  <header class="site-header site-header--over-hero">
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="brand site-nav__brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        Menú
+      </button>
+      <div class="site-nav__links" id="menu-principal">
+        <ul class="site-nav__group">
+          <li><a href="./index.html" aria-current="page">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+        </ul>
+        <ul class="site-nav__group">
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
+          <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
+          <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
   <section class="hero" aria-labelledby="titulo-inicio">
     <img class="hero__image" data-imagen="imagenPortada" alt="" fetchpriority="high" hidden>
-    <header class="hero__header">
-      <nav class="site-nav" aria-label="Navegación principal">
-        <a class="brand site-nav__brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
-          <span class="menu-toggle__icon" aria-hidden="true"></span>
-          Menú
-        </button>
-        <div class="site-nav__links" id="menu-principal">
-          <ul class="site-nav__group">
-            <li><a href="./index.html" aria-current="page">Inicio</a></li>
-            <li><a href="./nosotros.html">Nosotros</a></li>
-            <li><a data-destino="servicios" role="link" aria-disabled="true">Servicios</a></li>
-          </ul>
-          <ul class="site-nav__group">
-            <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
-            <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
-            <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>
-          </ul>
-        </div>
-      </nav>
-    </header>
     <div class="hero__copy shell">
       <h1 id="titulo-inicio">Muchos recuerdos en una imagen</h1>
       <p>Estudio de fotografía profesional</p>
@@ -211,7 +212,7 @@
         <ul>
           <li><a href="./index.html" aria-current="page">Inicio</a></li>
           <li><a href="./nosotros.html">Nosotros</a></li>
-          <li><a data-destino="servicios" role="link" aria-disabled="true">Servicios</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
           <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
           <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
           <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>

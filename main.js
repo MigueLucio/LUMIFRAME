@@ -23,6 +23,22 @@ function mostrarMenu(abierto) {
 
 navegacion.classList.add("is-enhanced");
 botonMenu.hidden = false;
+
+const cabeceraPortada = navegacion.closest(".site-header--over-hero");
+if (cabeceraPortada) {
+  const ajustarAltura = () => {
+    document.documentElement.style.setProperty("--home-nav-height", `${cabeceraPortada.offsetHeight}px`);
+  };
+  const actualizarFondo = () => cabeceraPortada.classList.toggle("is-over-photo", window.scrollY <= 16);
+
+  ajustarAltura();
+  cabeceraPortada.classList.add("is-overlay");
+  actualizarFondo();
+  new ResizeObserver(ajustarAltura).observe(cabeceraPortada);
+  window.addEventListener("scroll", actualizarFondo, { passive: true });
+  window.addEventListener("pageshow", actualizarFondo);
+}
+
 botonMenu.addEventListener("click", () => {
   const abierto = !menu.classList.contains("is-open");
   mostrarMenu(abierto);

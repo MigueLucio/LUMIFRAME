@@ -33,6 +33,15 @@ const configuracionLumiframe = {
     imagenPortafolioRetratos: "./assets/portafolio-retratos.jpg",
     imagenPortafolioComercial: "./assets/portafolio-comercial.jpg",
     imagenPortafolioParejas: "./assets/portafolio-parejas.jpg",
+    imagenServicioRetoque: "./assets/servicio-2-despues.jpeg",
+    imagenServicioProducto: "./assets/servicios-producto.jpg",
+    imagenServicioCorporativo: "./assets/servicio-3-despues.jpeg",
+    imagenServicioColorizacion: "./assets/servicio-1-despues.jpeg",
+    imagenServicioImpresion: "./assets/servicios-impresion.jpg",
+    imagenTestimonioServicios1: "./assets/servicios-testimonio-1.jpg",
+    imagenTestimonioServicios2: "./assets/servicios-testimonio-2.jpg",
+    imagenTestimonioServicios3: "./assets/servicios-testimonio-3.jpg",
+    imagenServiciosPortafolio: "./assets/servicios-portafolio.jpg",
   },
   descripciones: {
     imagenGaleria1: "",
@@ -43,7 +52,6 @@ const configuracionLumiframe = {
     imagenGaleria6: "",
   },
   destinos: {
-    servicios: "",
     portafolio: "",
     testimonios: "",
     contacto: "",

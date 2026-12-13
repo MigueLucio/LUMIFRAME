@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce los servicios de fotografía, edición, colorización e impresión Fine Art de Lumiframe.">
+  <title>Servicios | Lumiframe</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="brand site-nav__brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        Menú
+      </button>
+      <div class="site-nav__links" id="menu-principal">
+        <ul class="site-nav__group">
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html" aria-current="page">Servicios</a></li>
+        </ul>
+        <ul class="site-nav__group">
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
+          <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
+          <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="section shell services-intro" aria-labelledby="titulo-servicios">
+      <h1 id="titulo-servicios">Nuestros servicios</h1>
+      <p>Capturamos tus mejores momentos y damos nueva vida a tus recuerdos con fotografía digital, restauración fotográfica y contenido audiovisual. Trabajamos en retratos, eventos y proyectos creativos, y recuperamos fotografías antiguas con atención al detalle.</p>
+    </section>
+
+    <div class="shell service-catalog">
+      <article class="service-detail" aria-labelledby="servicio-retoque">
+        <div class="service-detail__body">
+          <div class="service-detail__summary">
+            <h2 id="servicio-retoque">Retoque y edición editorial</h2>
+            <p>Perfeccionamos cada toma con corrección de color, limpieza natural de piel y control preciso de luces y sombras. Buscamos un acabado editorial que conserve la expresión y los detalles de la imagen.</p>
+          </div>
+          <div class="service-detail__specs">
+            <h3>¿Qué incluye?</h3>
+            <ul>
+              <li>Retoque natural de piel.</li>
+              <li>Colorización y balance tonal.</li>
+              <li>Limpieza de fondos, objetos e imperfecciones.</li>
+              <li>Entrega en alta resolución para web e impresión.</li>
+            </ul>
+            <h3>Ideal para</h3>
+            <p>Sesiones personales, retratos, catálogos de moda o de producto y campañas publicitarias.</p>
+          </div>
+          <a class="button service-detail__quote" data-destino="contacto" role="link" aria-disabled="true">Solicitar cotización</a>
+        </div>
+        <div class="photo service-detail__photo">
+          <img data-imagen="imagenServicioRetoque" alt="" width="680" height="630" loading="lazy" hidden>
+        </div>
+      </article>
+
+      <article class="service-detail" aria-labelledby="servicio-producto">
+        <div class="service-detail__body">
+          <div class="service-detail__summary">
+            <h2 id="servicio-producto">Fotografía de producto y marca</h2>
+            <p>Creamos imágenes que resaltan la textura, el color y el valor de tus productos. Cuidamos que cada foto refleje la identidad de tu negocio, desde el catálogo hasta las redes sociales.</p>
+          </div>
+          <div class="service-detail__specs">
+            <h3>¿Qué incluye?</h3>
+            <ul>
+              <li>Dirección de arte e iluminación de estudio o locación.</li>
+              <li>Composición cenital, minimalista o ambientada.</li>
+              <li>Edición de color y limpieza de detalles.</li>
+            </ul>
+            <h3>Ideal para</h3>
+            <p>Emprendimientos, tiendas en línea, restaurantes, marcas de moda y cosmética que buscan renovar su catálogo.</p>
+          </div>
+          <a class="button service-detail__quote" data-destino="contacto" role="link" aria-disabled="true">Solicitar cotización</a>
+        </div>
+        <div class="photo service-detail__photo">
+          <img data-imagen="imagenServicioProducto" alt="" width="680" height="630" loading="lazy" hidden>
+        </div>
+      </article>
+
+      <article class="service-detail" aria-labelledby="servicio-corporativo">
+        <div class="service-detail__body">
+          <div class="service-detail__summary">
+            <h2 id="servicio-corporativo">Sesiones corporativas y marca personal</h2>
+            <p>Creamos retratos profesionales con iluminación cuidada y una dirección de poses que ayuda a transmitir cercanía, liderazgo y solidez.</p>
+          </div>
+          <div class="service-detail__specs">
+            <h3>¿Qué incluye?</h3>
+            <ul>
+              <li>Dirección de expresión y postura.</li>
+              <li>Iluminación profesional en estudio o en tu oficina.</li>
+              <li>Retoque editorial de piel, vestimenta y fondo.</li>
+            </ul>
+            <h3>Ideal para</h3>
+            <p>Profesionales, equipos, emprendedores y creadores de contenido que necesitan retratos para su empresa o perfil de LinkedIn.</p>
+          </div>
+          <a class="button service-detail__quote" data-destino="contacto" role="link" aria-disabled="true">Solicitar cotización</a>
+        </div>
+        <div class="photo service-detail__photo">
+          <img data-imagen="imagenServicioCorporativo" alt="" width="680" height="630" loading="lazy" hidden>
+        </div>
+      </article>
+
+      <article class="service-detail" aria-labelledby="servicio-colorizacion">
+        <div class="service-detail__body">
+          <div class="service-detail__summary">
+            <h2 id="servicio-colorizacion">Colorización de fotos antiguas</h2>
+            <p>Devolvemos la calidez y el realismo a fotografías en blanco y negro o sepia. Investigamos la paleta de la época y aplicamos los tonos de forma manual.</p>
+          </div>
+          <div class="service-detail__specs">
+            <h3>¿Qué incluye?</h3>
+            <ul>
+              <li>Reconstrucción realista de tonos de piel y ojos.</li>
+              <li>Colorización de vestimenta, paisajes y objetos.</li>
+              <li>Ajuste de luces, sombras y contraste.</li>
+              <li>Entrega en color y en blanco y negro restaurado.</li>
+            </ul>
+            <h3>Ideal para</h3>
+            <p>Retratos familiares, regalos conmemorativos y archivos históricos.</p>
+          </div>
+          <a class="button service-detail__quote" data-destino="contacto" role="link" aria-disabled="true">Solicitar cotización</a>
+        </div>
+        <div class="photo service-detail__photo">
+          <img data-imagen="imagenServicioColorizacion" alt="" width="680" height="630" loading="lazy" hidden>
+        </div>
+      </article>
+
+      <article class="service-detail" aria-labelledby="servicio-impresion">
+        <div class="service-detail__body">
+          <div class="service-detail__summary">
+            <h2 id="servicio-impresion">Impresión Fine Art y enmarcado</h2>
+            <p>Transformamos tus fotografías restauradas o tus sesiones más especiales en piezas impresas de calidad de galería y enmarcadas a medida.</p>
+          </div>
+          <div class="service-detail__specs">
+            <h3>¿Qué incluye?</h3>
+            <ul>
+              <li>Impresión giclée con tintas pigmentadas de archivo.</li>
+              <li>Papeles Fine Art certificados de algodón, mate o satinado.</li>
+              <li>Enmarcado artesanal en madera natural o con acabados modernos.</li>
+            </ul>
+            <h3>Ideal para</h3>
+            <p>Fotografías familiares, retratos conmemorativos, regalos y decoración de interiores.</p>
+          </div>
+          <a class="button service-detail__quote" data-destino="contacto" role="link" aria-disabled="true">Solicitar cotización</a>
+        </div>
+        <div class="photo service-detail__photo">
+          <img data-imagen="imagenServicioImpresion" alt="" width="680" height="630" loading="lazy" hidden>
+        </div>
+      </article>
+    </div>
+
+    <section class="section shell service-testimonials" aria-labelledby="titulo-testimonios">
+      <div class="service-testimonials__header">
+        <h2 id="titulo-testimonios">Nuestros clientes dicen</h2>
+        <a class="button" data-destino="testimonios" role="link" aria-disabled="true">Ver más testimonios</a>
+      </div>
+      <div class="testimonials__grid">
+        <figure class="testimonial">
+          <div class="photo testimonial__photo"><img data-imagen="imagenTestimonioServicios1" alt="" width="640" height="512" loading="lazy" hidden></div>
+          <blockquote><p>“Recuperaron la única foto que teníamos de mis abuelos. El nivel de detalle en la restauración y la naturalidad del color nos emocionó a toda la familia.”</p></blockquote>
+          <figcaption><strong>Camila Mendoza</strong> · Abogada</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="photo testimonial__photo"><img data-imagen="imagenTestimonioServicios2" alt="" width="640" height="512" loading="lazy" hidden></div>
+          <blockquote><p>“Desde que renovamos las fotos de nuestro catálogo, la percepción de nuestra marca cambió por completo. Supieron captar la esencia de cada producto con una luz increíble.”</p></blockquote>
+          <figcaption><strong>Diego Valdivia</strong> · Gerente de Café Inka</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="photo testimonial__photo"><img data-imagen="imagenTestimonioServicios3" alt="" width="640" height="512" loading="lazy" hidden></div>
+          <blockquote><p>“Buscábamos retratos ejecutivos que se vieran modernos y naturales, sin poses rígidas. El resultado y el acabado editorial superaron nuestras expectativas.”</p></blockquote>
+          <figcaption><strong>Valeria Ríos</strong> · Directora de Marketing en Nova Consultores</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="contact-banner service-portfolio" aria-labelledby="titulo-portafolio">
+      <img class="contact-banner__image" data-imagen="imagenServiciosPortafolio" alt="" width="1248" height="450" loading="lazy" hidden>
+      <div class="shell service-portfolio__content">
+        <div class="service-portfolio__copy">
+          <h2 id="titulo-portafolio">Explora nuestro portafolio</h2>
+          <p>Descubre nuestros retratos, restauraciones y producciones audiovisuales. Trabajamos con luz, técnica y sensibilidad para contar cada historia.</p>
+        </div>
+        <ul class="service-portfolio__categories">
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Retratos</a></li>
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Restauraciones</a></li>
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Audiovisual</a></li>
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Comercial y marca</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section shell service-contact" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Ponte en contacto</h2>
+      <p>Si nuestro trabajo se ajusta a tus necesidades y gustos estéticos, envíanos un mensaje.</p>
+      <a class="button" data-destino="contacto" role="link" aria-disabled="true">Hablemos</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <div class="footer__identity">
+        <a class="brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+        <p>Muchos recuerdos<br> en una imagen</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html" aria-current="page">Servicios</a></li>
+          <li><a data-destino="portafolio" role="link" aria-disabled="true">Portafolio</a></li>
+          <li><a data-destino="testimonios" role="link" aria-disabled="true">Testimonios</a></li>
+          <li><a data-destino="contacto" role="link" aria-disabled="true">Contacto</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copyright">© 2026 LUMIFRAME. Imágenes y trabajos de demostración.</p>
+      <a class="footer__youtube" data-destino="youtube" role="link" aria-disabled="true">
+        <span class="play-icon" aria-hidden="true"></span>
+        YouTube
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
