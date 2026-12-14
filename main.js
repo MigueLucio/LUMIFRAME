@@ -59,6 +59,37 @@ document.addEventListener("click", (evento) => {
   }
 });
 
+const formularioContacto = document.querySelector(".contact-form");
+if (formularioContacto) {
+  const correoLumiframe = document.querySelector("#correo-lumiframe");
+  const mensaje = formularioContacto.elements.namedItem("mensaje");
+
+  mensaje.addEventListener("input", () => mensaje.setCustomValidity(""));
+  formularioContacto.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+
+    const texto = mensaje.value.trim();
+    if (!texto) {
+      mensaje.setCustomValidity("Escribe un mensaje.");
+      mensaje.reportValidity();
+      return;
+    }
+
+    const datos = new FormData(formularioContacto);
+    const asunto = encodeURIComponent("Consulta desde Lumiframe");
+    const cuerpo = encodeURIComponent([
+      `Nombre: ${datos.get("nombre").trim()}`,
+      `Correo: ${datos.get("correo").trim()}`,
+      "",
+      texto.replace(/\r?\n/g, "\r\n"),
+    ].join("\r\n"));
+
+    window.location.href = `${correoLumiframe.href}?subject=${asunto}&body=${cuerpo}`;
+  });
+
+  formularioContacto.querySelector("[type=submit]").disabled = false;
+}
+
 for (const comparador of document.querySelectorAll(".comparison")) {
   const control = comparador.querySelector(".comparison__input");
 
@@ -85,7 +116,7 @@ for (const imagen of document.querySelectorAll("[data-imagen]")) {
     if (descripcion) {
       imagen.alt = descripcion;
       botonFoto.setAttribute("aria-label", `Ampliar foto: ${descripcion}`);
-    } else {
+    } else if (!imagen.alt) {
       imagen.alt = `Fotografía ${nombre.replace("imagenGaleria", "")} de la galería`;
     }
   }
@@ -99,7 +130,7 @@ for (const imagen of document.querySelectorAll("[data-imagen]")) {
   }
 }
 
-const galeria = document.querySelector(".gallery__grid");
+const galeria = document.querySelector("[data-galeria]");
 const visor = document.querySelector(".viewer");
 
 if (galeria && visor) {

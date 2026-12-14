@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora el trabajo de Lumiframe en bodas, compromisos, retratos, parejas, fotografía comercial y restauración.">
+  <title>Portafolio | Lumiframe</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="brand site-nav__brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        Menú
+      </button>
+      <div class="site-nav__links" id="menu-principal">
+        <ul class="site-nav__group">
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+        </ul>
+        <ul class="site-nav__group">
+          <li><a href="./portafolio.html" aria-current="page">Portafolio</a></li>
+          <li><a href="./testimonios.html">Testimonios</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero portfolio-hero" aria-labelledby="titulo-portafolio">
+      <img class="hero__image" data-imagen="imagenPortafolioPortada" alt="" fetchpriority="high" hidden>
+      <h1 id="titulo-portafolio">Portafolio</h1>
+    </section>
+
+    <section class="section shell portfolio-index" aria-label="Categorías del portafolio">
+      <ul class="portfolio-index__grid">
+        <li>
+          <a class="photo portfolio-card" href="./portafolio-boda.html">
+            <img data-imagen="imagenCategoriaBoda" alt="" width="720" height="600" loading="lazy" hidden>
+            <span>Boda</span>
+          </a>
+        </li>
+        <li>
+          <a class="photo portfolio-card" href="./portafolio-compromisos.html">
+            <img data-imagen="imagenCategoriaCompromisos" alt="" width="720" height="600" loading="lazy" hidden>
+            <span>Compromisos</span>
+          </a>
+        </li>
+        <li>
+          <a class="photo portfolio-card" href="./portafolio-retratos.html">
+            <img data-imagen="imagenCategoriaRetratos" alt="" width="720" height="600" loading="lazy" hidden>
+            <span>Retratos</span>
+          </a>
+        </li>
+        <li>
+          <a class="photo portfolio-card" href="./portafolio-parejas.html">
+            <img data-imagen="imagenCategoriaParejas" alt="" width="720" height="600" loading="lazy" hidden>
+            <span>Parejas</span>
+          </a>
+        </li>
+        <li>
+          <a class="photo portfolio-card" href="./portafolio-comercial.html">
+            <img data-imagen="imagenCategoriaComercial" alt="" width="720" height="600" loading="lazy" hidden>
+            <span>Comercial</span>
+          </a>
+        </li>
+        <li>
+          <a class="photo portfolio-card" href="./portafolio-restauracion.html">
+            <img data-imagen="imagenCategoriaRestauracion" alt="" width="720" height="600" loading="lazy" hidden>
+            <span>Restauración</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <div class="footer__identity">
+        <a class="brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+        <p>Muchos recuerdos<br> en una imagen</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+          <li><a href="./portafolio.html" aria-current="page">Portafolio</a></li>
+          <li><a href="./testimonios.html">Testimonios</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copyright">© 2026 LUMIFRAME. Imágenes y trabajos de demostración.</p>
+      <a class="footer__youtube" data-destino="youtube" role="link" aria-disabled="true">
+        <span class="play-icon" aria-hidden="true"></span>
+        YouTube
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

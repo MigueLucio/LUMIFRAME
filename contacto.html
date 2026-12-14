@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ponte en contacto con Lumiframe para conversar sobre fotografía, video, edición y restauración.">
+  <title>Contacto | Lumiframe</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="brand site-nav__brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        Menú
+      </button>
+      <div class="site-nav__links" id="menu-principal">
+        <ul class="site-nav__group">
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+        </ul>
+        <ul class="site-nav__group">
+          <li><a href="./portafolio.html">Portafolio</a></li>
+          <li><a href="./testimonios.html">Testimonios</a></li>
+          <li><a href="./contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="section shell contact-intro" aria-labelledby="titulo-contacto">
+      <div class="photo contact-intro__photo">
+        <img data-imagen="imagenContactoFormulario" alt="" width="610" height="1160" fetchpriority="high" hidden>
+      </div>
+      <div class="contact-intro__panel">
+        <h1 id="titulo-contacto">Conectemos</h1>
+        <p class="contact-intro__lead">Me encantaría saber de ti y conversar sobre cómo podemos darle vida a tu visión. Déjame un mensaje rápido.</p>
+
+        <form class="contact-form" aria-describedby="ayuda-formulario">
+          <div class="contact-form__field">
+            <label for="nombre-contacto">Nombre</label>
+            <input id="nombre-contacto" name="nombre" type="text" autocomplete="name" pattern=".*\S.*" required>
+          </div>
+          <div class="contact-form__field">
+            <label for="correo-visitante">Correo electrónico</label>
+            <input id="correo-visitante" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="contact-form__field">
+            <label for="mensaje-contacto">Mensaje</label>
+            <textarea id="mensaje-contacto" name="mensaje" rows="6" required></textarea>
+          </div>
+          <div class="contact-form__submit">
+            <button class="button" type="submit" disabled>Enviar mensaje</button>
+            <p id="ayuda-formulario">Se abrirá un borrador en tu aplicación de correo.</p>
+            <noscript><p>Puedes escribirnos desde el enlace de correo en Información de contacto.</p></noscript>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-info" aria-labelledby="titulo-informacion">
+      <div class="section shell contact-info__content">
+        <h2 id="titulo-informacion">Información de contacto</h2>
+        <div class="contact-info__grid">
+          <p>Prolongación 15 de Julio s/n, Zona D de Huaycán, distrito de Ate, Lima.</p>
+          <p>Pasa por el instituto de lunes a viernes, de 10 a. m. a 5 p. m., o envíanos un mensaje y nos comunicaremos contigo.</p>
+          <address>
+            <a id="correo-lumiframe" href="mailto:lumiframe@mail.com">lumiframe@mail.com</a>
+            <a href="tel:+51916630005">+51 916 630 005</a>
+          </address>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell latest-work" aria-labelledby="titulo-trabajos">
+      <h2 class="section-title" id="titulo-trabajos">Últimos trabajos</h2>
+      <div class="latest-work__grid">
+        <figure>
+          <div class="photo latest-work__photo">
+            <img data-imagen="imagenTrabajoRecuerdosNavidad" alt="" width="460" height="700" loading="lazy" hidden>
+          </div>
+          <figcaption><strong>Recuerdos de Navidad</strong><span>Esther y Jazmín</span></figcaption>
+        </figure>
+        <figure>
+          <div class="photo latest-work__photo">
+            <img data-imagen="imagenTrabajoSantaMail" alt="" width="460" height="700" loading="lazy" hidden>
+          </div>
+          <figcaption><strong>Santa Mail</strong><span>Centro Comercial El Pino</span></figcaption>
+        </figure>
+        <figure>
+          <div class="photo latest-work__photo">
+            <img data-imagen="imagenTrabajoCalendario" alt="" width="460" height="700" loading="lazy" hidden>
+          </div>
+          <figcaption><strong>Calendario navideño</strong><span>Producto de Día C</span></figcaption>
+        </figure>
+        <figure>
+          <div class="photo latest-work__photo">
+            <img data-imagen="imagenTrabajoPromocion" alt="" width="460" height="700" loading="lazy" hidden>
+          </div>
+          <figcaption><strong>Fiesta de promoción</strong><span>Promoción Lunatica 2026</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <div class="footer__identity">
+        <a class="brand" href="./index.html" aria-label="Lumiframe, Inicio">LUMIFRAME</a>
+        <p>Muchos recuerdos<br> en una imagen</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./nosotros.html">Nosotros</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+          <li><a href="./portafolio.html">Portafolio</a></li>
+          <li><a href="./testimonios.html">Testimonios</a></li>
+          <li><a href="./contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copyright">© 2026 LUMIFRAME. Imágenes y trabajos de demostración.</p>
+      <a class="footer__youtube" data-destino="youtube" role="link" aria-disabled="true">
+        <span class="play-icon" aria-hidden="true"></span>
+        YouTube
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
