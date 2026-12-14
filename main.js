@@ -108,7 +108,8 @@ for (const comparador of document.querySelectorAll(".comparison")) {
 
 for (const imagen of document.querySelectorAll("[data-imagen]")) {
   const nombre = imagen.dataset.imagen;
-  const ruta = imagenes[nombre]?.trim();
+  const fuente = imagenes[nombre];
+  const ruta = (typeof fuente === "string" ? fuente : fuente?.src)?.trim();
   const botonFoto = imagen.closest(".gallery__item");
 
   if (botonFoto) {
@@ -126,6 +127,10 @@ for (const imagen of document.querySelectorAll("[data-imagen]")) {
       imagen.hidden = false;
       if (botonFoto) botonFoto.disabled = false;
     });
+    if (fuente?.srcset) {
+      imagen.sizes = "100vw";
+      imagen.srcset = fuente.srcset;
+    }
     imagen.src = ruta;
   }
 }
@@ -146,6 +151,15 @@ if (galeria && visor) {
     imagenAmpliada.alt = imagen.alt;
     imagenAmpliada.src = imagen.currentSrc || imagen.src;
     visor.showModal();
+
+    const rutaAmpliada = imagenes[imagen.dataset.imagen]?.ampliada;
+    if (rutaAmpliada) {
+      const detalle = new Image();
+      detalle.addEventListener("load", () => {
+        if (visor.open && botonFotoActivo === botonFoto) imagenAmpliada.src = detalle.src;
+      }, { once: true });
+      detalle.src = rutaAmpliada;
+    }
   });
 
   visor.addEventListener("click", (evento) => {
