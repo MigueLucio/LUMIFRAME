@@ -63,6 +63,11 @@ const formularioContacto = document.querySelector(".contact-form");
 if (formularioContacto) {
   const correoLumiframe = document.querySelector("#correo-lumiframe");
   const mensaje = formularioContacto.elements.namedItem("mensaje");
+  const servicio = formularioContacto.elements.namedItem("servicio");
+  const servicioSolicitado = new URLSearchParams(window.location.search).get("servicio");
+  if ([...servicio.options].some((opcion) => opcion.value === servicioSolicitado)) {
+    servicio.value = servicioSolicitado;
+  }
 
   mensaje.addEventListener("input", () => mensaje.setCustomValidity(""));
   formularioContacto.addEventListener("submit", (evento) => {
@@ -77,12 +82,13 @@ if (formularioContacto) {
 
     const datos = new FormData(formularioContacto);
     const asunto = encodeURIComponent("Consulta desde Lumiframe");
-    const cuerpo = encodeURIComponent([
+    const lineas = [
       `Nombre: ${datos.get("nombre").trim()}`,
       `Correo: ${datos.get("correo").trim()}`,
-      "",
-      texto.replace(/\r?\n/g, "\r\n"),
-    ].join("\r\n"));
+    ];
+    if (servicio.value) lineas.push("Servicio: " + servicio.selectedOptions[0].textContent.trim());
+    lineas.push("", texto.replace(/\r?\n/g, "\r\n"));
+    const cuerpo = encodeURIComponent(lineas.join("\r\n"));
 
     window.location.href = `${correoLumiframe.href}?subject=${asunto}&body=${cuerpo}`;
   });
@@ -133,6 +139,35 @@ for (const imagen of document.querySelectorAll("[data-imagen]")) {
     }
     imagen.src = ruta;
   }
+}
+
+const columnasAudiovisual = document.querySelectorAll(".audiovisual-mosaic__column");
+if (columnasAudiovisual.length) {
+  const alturas = Array.from(columnasAudiovisual, () => 0);
+  configuracionLumiframe.videosAudiovisuales.forEach(({ titulo, src, formato, portada }, indice) => {
+    const caja = document.createElement("div");
+    caja.className = "audiovisual-mosaic__video";
+    caja.dataset.formato = formato;
+    caja.style.order = indice;
+
+    if (src) {
+      const video = document.createElement("video");
+      video.controls = true;
+      video.preload = "none";
+      video.playsInline = true;
+      if (portada) video.poster = portada;
+      video.src = src;
+      video.setAttribute("aria-label", titulo);
+      caja.append(video);
+    } else {
+      caja.textContent = titulo;
+    }
+
+    const columna = alturas.indexOf(Math.min(...alturas));
+    columnasAudiovisual[columna].append(caja);
+    // Estima la altura de cada caja en función del ancho común de las columnas.
+    alturas[columna] += formato === "vertical" ? 16 / 9 : 9 / 16;
+  });
 }
 
 const galeria = document.querySelector("[data-galeria]");

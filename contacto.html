@@ -46,7 +46,7 @@
         <h1 id="titulo-contacto">Conectemos</h1>
         <p class="contact-intro__lead">Me encantaría saber de ti y conversar sobre cómo podemos darle vida a tu visión. Déjame un mensaje rápido.</p>
 
-        <form class="contact-form" aria-describedby="ayuda-formulario">
+        <form id="formulario-contacto" class="contact-form" aria-describedby="ayuda-formulario">
           <div class="contact-form__field">
             <label for="nombre-contacto">Nombre</label>
             <input id="nombre-contacto" name="nombre" type="text" autocomplete="name" pattern=".*\S.*" required>
@@ -54,6 +54,17 @@
           <div class="contact-form__field">
             <label for="correo-visitante">Correo electrónico</label>
             <input id="correo-visitante" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="contact-form__field">
+            <label for="servicio-contacto">Servicio</label>
+            <select id="servicio-contacto" name="servicio">
+              <option value="">Selecciona un servicio</option>
+              <option value="retoque">Retoque y edición editorial</option>
+              <option value="producto">Fotografía de producto y marca</option>
+              <option value="corporativo">Sesiones corporativas y marca personal</option>
+              <option value="colorizacion">Colorización de fotos antiguas</option>
+              <option value="impresion">Impresión Fine Art y enmarcado</option>
+            </select>
           </div>
           <div class="contact-form__field">
             <label for="mensaje-contacto">Mensaje</label>
